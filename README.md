@@ -1,30 +1,76 @@
-# Legacy Repository Notice — TRTT Voyage
+# TRTT Voyage — Repository Placeholder / Pending Classification
 
-**Repository:** `Cocvghuj-trtt-news-bot-fix`  
-**Owner:** Engr. Abu Taher — [GitHub profile](https://github.com/Cocvghuj)  
-**Main project:** [TRTT Voyage](https://trttvoyage.com)
+This repository currently contains only this README file. No application source, workflow, deployment configuration, or documented function was found during the repository inspection on 27 November 2026.
 
-## Purpose and status
+## Project Identity
 
-This repository currently contains only this README and no verified application source. It is retained as a legacy troubleshooting placeholder so that its history and repository URL are not lost.
+- **Owner:** Engr. Abu Taher
+- **Brand:** TRTT Voyage — From Vision to Global Brand! Explore Beyond. Discover Everything.
+- **Official website:** https://www.trttvoyage.com
+- **Canonical TRTT website/app source:** https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot
 
-It is **not** the active TRTT Voyage website, publishing engine, Blogger theme, or production source of truth. Do not deploy it or add credentials here.
+## Current Status
 
-## Use the maintained repository
+- **Purpose:** NOT VERIFIED
+- **Application code:** NOT FOUND in the inspected repository contents
+- **Deployment URL:** NOT VERIFIED
+- **Relationship to the canonical TRTT website repository:** NOT VERIFIED
 
-- [Main TRTT Voyage development repository](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot)
-- [Diamond King command center](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6)
-- [TRTT Voyage official website](https://trttvoyage.com)
-- [GitHub organization](https://github.com/Trttvoyage)
+Do not use this repository as the production source or as proof of a working deployment until its purpose and contents are confirmed.
 
-## Official public links
+## Next Safe Step
 
-- [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M)
-- [Telegram Channel](https://t.me/trttnews24bd)
-- [Facebook](https://www.facebook.com/profile.php?id=61595319351601)
-- [CodePen](https://codepen.io/Abu-Taher-the-styleful)
-- [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
+Classify the repository before adding code or connecting it to a workflow. Keep production website development in the canonical repository linked above unless the Owner explicitly approves a different architecture.
 
-## Disclaimer
+## Security
 
-The repository name is historical. The public brand is TRTT Voyage. No feature, deployment, or integration is claimed by this placeholder. Preserve repository history and use the maintained main repository for new development.
+Never commit API keys, access tokens, passwords, private contact details, or account recovery information.
+
+---
+
+**TRTT Voyage · ONE TEAM. ONE VISION. ONE JOURNEY.**
+
+---
+
+## TRTT Voyage Cosmic GitOps Crown
+
+<p align="center"><a href="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown" width="720" /></a></p>
+
+**TRTT Voyage — Brotherhood • Vision • Innovation • Truth**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+### Six Operational Hubs
+
+| Hub | Canonical repository | Responsibility |
+|---|---|---|
+| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Owner authority, repository policy, privacy, security and evidence |
+| AI Factory / GitOps | [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Repository orchestration, quality gates, tests and PR preparation |
+| CRM Product | [TRTT CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | Independent CRM product source, workflows and data boundaries |
+| Publishing | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing workflow |
+| Blogger Theme | [TRTT Blogger Theme Design](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, visual system and publishing presentation |
+| Registry / Discovery | [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue and verified discovery links |
+
+These are portfolio navigation links only. They do not prove runtime integration, shared data, deployment or automated execution. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+
+---
+
+## Six-Hub README Image Gallery
+
+Each image is the official visual asset used by that hub's own README. Select an image to open the corresponding repository README. These are README artwork previews, not full-page screenshots or proof of a technical integration.
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg" alt="TheRules — Governance README" width="180"></a><br><sub>GOVERNANCE · TheRules</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/01-sovereign-ai-os.svg" alt="DR-DK Sovereign AI OS — Factory README" width="180"></a><br><sub>FACTORY · DR-DK SOVEREIGN AI OS</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/02-clientflow.svg" alt="TRTT ClientFlow — CRM Product README" width="180"></a><br><sub>CRM PRODUCT · TRTT-CLIENTFLOW</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg" alt="TRTT Voyage Publishing — Publishing README" width="180"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg" alt="Blogger Theme Design Center — Presentation README" width="180"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/05-github-seo-spider-web.svg" alt="GitHub SEO Spider Web — Discovery README" width="180"></a><br><sub>DISCOVERY · GITHUB SEO SPIDER WEB</sub></td>
+</tr>
+</table>
+</div>
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
