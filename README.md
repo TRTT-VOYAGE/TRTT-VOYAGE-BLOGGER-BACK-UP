@@ -1,6 +1,6 @@
 # TRTT Voyage — Repository Placeholder / Pending Classification
 
-This repository currently contains only this README file. No application source, workflow, deployment configuration, or documented function was found during the repository inspection on 27 November 2026.
+This repository currently contains three tracked documentation files: this README, `.github/TRTT-SOVEREIGN-CORE.md`, and `archive/README-original-2026-11-27.md`. The inspected default-branch tree contains no application source files, workflow definitions, or deployment configuration. The archived README is a preserved text record, not an application entry point. This inventory was checked on 21 December 2026.
 
 ## Project Identity
 
