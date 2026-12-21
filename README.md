@@ -1,5 +1,14 @@
 # TRTT Voyage — Repository Placeholder / Pending Classification
 
+
+
+> **DIAMOND KING ASSISTANT** — AI Collaborator in the TRTT Voyage ecosystem.
+>
+> **Human Owner:** ABU TAHER · **AI Collaborator:** DIAMOND KING ASSISTANT
+>
+> Human-led, AI-assisted, GitHub-verifiable. The Owner retains review and merge authority; repository changes must remain within authorized scope and supported by verifiable evidence.
+>
+> [Collaboration charter](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
 This repository currently contains three tracked documentation files: this README, `.github/TRTT-SOVEREIGN-CORE.md`, and `archive/README-original-2026-11-27.md`. The inspected default-branch tree contains no application source files, workflow definitions, or deployment configuration. The archived README is a preserved text record, not an application entry point. This inventory was checked on 21 December 2026.
 
 ## Project Identity
